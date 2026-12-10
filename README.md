@@ -10,12 +10,6 @@ These days most of my side projects are tools for coding agents: open-source kit
 
 I'm open to AI engineering and software engineering roles, remote or in İzmir. You can reach me on [LinkedIn](https://www.linkedin.com/in/tansuasici/).
 
-### AI stack
-- **Agents:** MCP, A2A, tool and function calling, prompt and context engineering, LangChain
-- **Models and APIs:** OpenAI, Anthropic, Groq, local models with vLLM
-- **Retrieval:** embeddings, reranking, Qdrant
-- **Coding agents:** Claude Code, Cursor, Codex, Gemini CLI
-
 ### Projects
 <!-- PORTFOLIO:START -->
 | | Project | Description |
