@@ -9,11 +9,11 @@ I build software and try new things with AI. I'm also pursuing a PhD in agentic 
 | <img src="https://tansuasici.com/assets/logo/claudecodekit.png" width="28" height="28" alt="ClaudeCodeKit"> | [ClaudeCodeKit](https://claudecodekit.tansuasici.com/) | Make Claude behave like a staff engineer |
 | <img src="https://tansuasici.com/assets/logo/claudedesignkit.png" width="28" height="28" alt="ClaudeDesignKit"> | [ClaudeDesignKit](https://claudedesignkit.tansuasici.com/) | Make Claude an opinionated designer-engineer |
 | <img src="https://tansuasici.com/assets/logo/claudemarketingkit.png" width="28" height="28" alt="ClaudeMarketingKit"> | [ClaudeMarketingKit](https://claudemarketingkit.tansuasici.com/) | Make Claude an evidence-driven marketer |
+| <img src="https://tansuasici.com/assets/logo/claudeplaybookkit.png" width="28" height="28" alt="ClaudePlaybookKit"> | [ClaudePlaybookKit](https://claudeplaybookkit.tansuasici.com/) | Opinionated engineering playbook for modern software teams |
 | <img src="https://tansuasici.com/assets/logo/clauderesearchkit.png" width="28" height="28" alt="ClaudeResearchKit"> | [ClaudeResearchKit](https://clauderesearchkit.tansuasici.com/) | Make Claude a rigorous co-author |
 | <img src="https://tansuasici.com/assets/logo/claudevideokit.png" width="28" height="28" alt="ClaudeVideoKit"> | [ClaudeVideoKit](https://claudevideokit.tansuasici.com/) | Make Claude a careful video editor |
 | <img src="https://tansuasici.com/assets/logo/cleany.png" width="28" height="28" alt="Cleany"> | [Cleany](https://github.com/tansuasici/Cleany) | See where your disk space went, clean up safely |
 | <img src="https://tansuasici.com/assets/logo/countrystatecity.png" width="28" height="28" alt="CountryStateCity"> | [CountryStateCity](https://countrystatecity.tansuasici.com/) | Complete world location data, simple & reliable |
-| <img src="https://tansuasici.com/assets/logo/devplaybook.png" width="28" height="28" alt="Dev Playbook"> | [Dev Playbook](https://devplaybook.tansuasici.com/) | Opinionated engineering playbook for modern software teams |
 | <img src="https://tansuasici.com/assets/logo/docsync.png" width="28" height="28" alt="DocSync"> | [DocSync](https://github.com/tansuasici/DocSync) | Write docs once in GitHub, publish everywhere |
 | <img src="https://tansuasici.com/assets/logo/environews.png" width="28" height="28" alt="EnviroNews"> | [EnviroNews](https://environews.net/) | The news our planet deserves |
 | <img src="https://tansuasici.com/assets/logo/hackne.png" width="28" height="28" alt="HackNe"> | [HackNe](https://hackne.tansuasici.com/) | A faster, quieter way to browse Hacker News |
@@ -24,6 +24,7 @@ I build software and try new things with AI. I'm also pursuing a PhD in agentic 
 | <img src="https://tansuasici.com/assets/logo/reshot.png" width="28" height="28" alt="Reshot"> | [Reshot](https://github.com/tansuasici/Reshot) | Screenshot, mark it up, share it |
 | <img src="https://tansuasici.com/assets/logo/soluvit.png" width="28" height="28" alt="Soluvit"> | [Soluvit](https://soluvit.tansuasici.com/) | Track UV exposure, estimate vitamin D in real time |
 | <img src="https://tansuasici.com/assets/logo/tansuasici.png" width="28" height="28" alt="tansuasici.com"> | [tansuasici.com](https://tansuasici.com/) | Personal portfolio |
+| <img src="https://tansuasici.com/assets/logo/tnsai.png" width="28" height="28" alt="TnsAI Framework"> | [TnsAI Framework](https://tnsai.dev/) | Java framework for building AI agents on the JVM |
 | <img src="https://tansuasici.com/assets/logo/vizity.png" width="28" height="28" alt="Vizity"> | [Vizity](https://vizity.xyz/) | Digital business cards, reinvented |
 <!-- PORTFOLIO:END -->
 
