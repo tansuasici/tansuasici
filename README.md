@@ -1,6 +1,10 @@
 ## Hi, I'm Tansu 👋 
 
-I build software and try new things with AI. I'm also pursuing a PhD in agentic AI.
+I'm an AI engineer and software engineer based in İzmir, Turkey. I've spent more than five years building web and mobile products with TypeScript, Next.js, React, Flutter and .NET, most recently as Frontend and Mobile Team Lead at Lastik Borsası.
+
+I'm also a PhD candidate at Ege University, where I research LLM-based multi-agent systems. Our work on roles in LLM-enhanced multi-agent systems was published at EMAS, a workshop of AAMAS.
+
+I'm open to AI engineering and software engineering roles, remote or in İzmir. You can reach me on [LinkedIn](https://www.linkedin.com/in/tansuasici/) and find more of my work at [tansuasici.com](https://tansuasici.com).
 
 ### Projects
 <!-- PORTFOLIO:START -->
@@ -9,11 +13,11 @@ I build software and try new things with AI. I'm also pursuing a PhD in agentic 
 | <img src="https://tansuasici.com/assets/logo/claudecodekit.png" width="28" height="28" alt="ClaudeCodeKit"> | [ClaudeCodeKit](https://claudecodekit.tansuasici.com/) | Make Claude behave like a staff engineer |
 | <img src="https://tansuasici.com/assets/logo/claudedesignkit.png" width="28" height="28" alt="ClaudeDesignKit"> | [ClaudeDesignKit](https://claudedesignkit.tansuasici.com/) | Make Claude an opinionated designer-engineer |
 | <img src="https://tansuasici.com/assets/logo/claudemarketingkit.png" width="28" height="28" alt="ClaudeMarketingKit"> | [ClaudeMarketingKit](https://claudemarketingkit.tansuasici.com/) | Make Claude an evidence-driven marketer |
+| <img src="https://tansuasici.com/assets/logo/devplaybook.png" width="28" height="28" alt="ClaudePlaybookKit"> | [ClaudePlaybookKit](https://github.com/tansuasici/claude-playbook-kit) | Opinionated engineering playbook for modern software teams |
 | <img src="https://tansuasici.com/assets/logo/clauderesearchkit.png" width="28" height="28" alt="ClaudeResearchKit"> | [ClaudeResearchKit](https://clauderesearchkit.tansuasici.com/) | Make Claude a rigorous co-author |
 | <img src="https://tansuasici.com/assets/logo/claudevideokit.png" width="28" height="28" alt="ClaudeVideoKit"> | [ClaudeVideoKit](https://claudevideokit.tansuasici.com/) | Make Claude a careful video editor |
 | <img src="https://tansuasici.com/assets/logo/cleany.png" width="28" height="28" alt="Cleany"> | [Cleany](https://github.com/tansuasici/Cleany) | See where your disk space went, clean up safely |
 | <img src="https://tansuasici.com/assets/logo/countrystatecity.png" width="28" height="28" alt="CountryStateCity"> | [CountryStateCity](https://countrystatecity.tansuasici.com/) | Complete world location data, simple & reliable |
-| <img src="https://tansuasici.com/assets/logo/devplaybook.png" width="28" height="28" alt="Dev Playbook"> | [Dev Playbook](https://devplaybook.tansuasici.com/) | Opinionated engineering playbook for modern software teams |
 | <img src="https://tansuasici.com/assets/logo/docsync.png" width="28" height="28" alt="DocSync"> | [DocSync](https://github.com/tansuasici/DocSync) | Write docs once in GitHub, publish everywhere |
 | <img src="https://tansuasici.com/assets/logo/environews.png" width="28" height="28" alt="EnviroNews"> | [EnviroNews](https://environews.net/) | The news our planet deserves |
 | <img src="https://tansuasici.com/assets/logo/hackne.png" width="28" height="28" alt="HackNe"> | [HackNe](https://hackne.tansuasici.com/) | A faster, quieter way to browse Hacker News |
@@ -27,7 +31,7 @@ I build software and try new things with AI. I'm also pursuing a PhD in agentic 
 | <img src="https://tansuasici.com/assets/logo/vizity.png" width="28" height="28" alt="Vizity"> | [Vizity](https://vizity.xyz/) | Digital business cards, reinvented |
 <!-- PORTFOLIO:END -->
 
-### Researches
+### Research
 | Project | Period |
 |---|---|
 | [Role Analysis, Design, and Implementation of Large Language Model (LLM)-Enhanced Multi-Agent Systems (MAS)](https://unisis.ege.edu.tr/avys/project/ECA4009F-02C7-480B-681E-08DE79D3FA35/b%C3%BCy%C3%BCk-dil-modelleri-llm-ile-g%C3%BC%C3%A7lendirilmis-%C3%A7ok-etmenli-sistemlerin-mas-rol-analizi-tasarimi-ve-ger%C3%A7eklestirimi) | February 24, 2026 — February 24, 2027 |
