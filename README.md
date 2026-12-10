@@ -1,10 +1,20 @@
 ## Hi, I'm Tansu 👋 
 
-I'm an AI engineer and software engineer based in İzmir, Turkey. I've spent more than five years building web and mobile products with TypeScript, Next.js, React, Flutter and .NET, most recently as Frontend and Mobile Team Lead at Lastik Borsası.
+I build software with LLM agents, and I research how to build them properly.
 
-I'm also a PhD candidate at Ege University, where I research LLM-based multi-agent systems. Our work on roles in LLM-enhanced multi-agent systems was published at EMAS, a workshop of AAMAS.
+I'm a PhD candidate at Ege University in İzmir, working on multi-agent systems that use large language models. My thesis proposes a role-based architecture that brings ideas from agent-oriented software engineering into LLM agents, and this work has been published as papers at EMAS, a workshop of the AAMAS conference. I also work as a researcher on a funded project on the same topic.
 
-I'm open to AI engineering and software engineering roles, remote or in İzmir. You can reach me on [LinkedIn](https://www.linkedin.com/in/tansuasici/) and find more of my work at [tansuasici.com](https://tansuasici.com).
+Before the PhD took most of my time, I spent five years building web and mobile products. Most recently I led a small frontend and mobile team at Lastik Borsası, where I rewrote the company's mobile app in Flutter and built a B2B e-commerce platform in Next.js.
+
+These days most of my side projects are tools for coding agents: open-source kits for Claude Code, a Java framework for building agents, and a few Flutter and macOS apps. You can find them at [tansuasici.com](https://tansuasici.com) and below.
+
+I'm open to AI engineering and software engineering roles, remote or in İzmir. You can reach me on [LinkedIn](https://www.linkedin.com/in/tansuasici/).
+
+### AI stack
+- **Agents:** MCP, A2A, tool and function calling, prompt and context engineering, LangChain
+- **Models and APIs:** OpenAI, Anthropic, Groq, local models with vLLM
+- **Retrieval:** embeddings, reranking, Qdrant
+- **Coding agents:** Claude Code, Cursor, Codex, Gemini CLI
 
 ### Projects
 <!-- PORTFOLIO:START -->
