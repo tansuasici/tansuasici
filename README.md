@@ -6,7 +6,7 @@ I'm a PhD candidate at Ege University in İzmir, working on multi-agent systems 
 
 Before the PhD took most of my time, I spent five years building web and mobile products. Most recently I led a small frontend and mobile team at Lastik Borsası, where I rewrote the company's mobile app in Flutter and built a B2B e-commerce platform in Next.js.
 
-These days most of my side projects are tools for coding agents: open-source kits for Claude Code, a Java framework for building agents, and a few Flutter and macOS apps. You can find them at [tansuasici.com](https://tansuasici.com) and below.
+These days most of my side projects are tools for coding agents. They include open-source kits for Claude Code, a Java framework for building agents, and a few Flutter and macOS apps. You can find them at [tansuasici.com](https://tansuasici.com) and below.
 
 I'm open to AI engineering and software engineering roles, remote or in İzmir. You can reach me on [LinkedIn](https://www.linkedin.com/in/tansuasici/).
 
