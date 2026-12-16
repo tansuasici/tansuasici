@@ -8,8 +8,6 @@ Before the PhD I spent about five years building web and mobile products, most r
 
 I also build open-source tools and small apps on the side. They are listed below and on [tansuasici.com](https://tansuasici.com).
 
-I'm open to AI engineering and software engineering roles, remote or in İzmir. You can reach me on [LinkedIn](https://www.linkedin.com/in/tansuasici/).
-
 ### Projects
 <!-- PORTFOLIO:START -->
 | | Project | Description |
