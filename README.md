@@ -6,7 +6,7 @@ My research focuses on multi-agent systems built with large language models. I'm
 
 Before starting my PhD, I spent about five years building web, mobile, and desktop products. In my last role, I led a small frontend and mobile team.
 
-In my spare time, I build open-source tools and small apps. You can find them below and on [tansuasici.com](https://tansuasici.com).
+In my spare time, I build open-source tools and small apps. You can find them below, along with my research projects and publications. There's more on [tansuasici.com](https://tansuasici.com).
 
 ### Projects
 <!-- PORTFOLIO:START -->
