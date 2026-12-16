@@ -2,11 +2,11 @@
 
 I'm an AI engineer and a PhD candidate at Ege University in İzmir.
 
-My research is on multi-agent systems built with large language models. I work on a role-based architecture that brings ideas from agent-oriented software engineering to LLM agents, and I publish this work at EMAS, a workshop of the AAMAS conference.
+My research focuses on multi-agent systems built with large language models. I'm developing a role-based architecture that brings ideas from agent-oriented software engineering to LLM agents, and I've published this work at EMAS, a workshop held at the AAMAS conference.
 
-Before the PhD I spent about five years building web and mobile products, most recently leading a small frontend and mobile team.
+Before starting my PhD, I spent about five years building web and mobile products. In my last role, I led a small frontend and mobile team.
 
-I also build open-source tools and small apps on the side. They are listed below and on [tansuasici.com](https://tansuasici.com).
+In my spare time, I build open-source tools and small apps. You can find them below and on [tansuasici.com](https://tansuasici.com).
 
 ### Projects
 <!-- PORTFOLIO:START -->
