@@ -4,7 +4,7 @@ I build software with LLM agents, and I research how to build them properly.
 
 I'm a PhD candidate at Ege University in İzmir, working on multi-agent systems that use large language models. My thesis proposes a role-based architecture that brings ideas from agent-oriented software engineering into LLM agents, and this work has been published as papers at EMAS, a workshop of the AAMAS conference. I also work as a researcher on a funded project on the same topic.
 
-Before the PhD took most of my time, I spent five years building web and mobile products. Most recently I led a small frontend and mobile team at Lastik Borsası, where I rewrote the company's mobile app in Flutter and built a B2B e-commerce platform in Next.js.
+Before the PhD took most of my time, I spent five years building web and mobile products. Most recently I led a small frontend and mobile team, where I rewrote the company's mobile app in Flutter and built a B2B e-commerce platform in Next.js.
 
 These days most of my side projects are tools for coding agents. They include open-source kits for Claude Code, a Java framework for building agents, and a few Flutter and macOS apps. You can find them at [tansuasici.com](https://tansuasici.com) and below.
 
