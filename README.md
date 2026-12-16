@@ -1,12 +1,12 @@
-## Hi, I'm Tansu 👋 
+## Hi, I'm Tansu
 
-I build software with LLM agents, and I research how to build them properly.
+I'm an AI engineer and a PhD candidate at Ege University in İzmir.
 
-I'm a PhD candidate at Ege University in İzmir, working on multi-agent systems that use large language models. My thesis proposes a role-based architecture that brings ideas from agent-oriented software engineering into LLM agents, and this work has been published as papers at EMAS, a workshop of the AAMAS conference. I also work as a researcher on a funded project on the same topic.
+My research is on multi-agent systems built with large language models. I work on a role-based architecture that brings ideas from agent-oriented software engineering to LLM agents, and I publish this work at EMAS, a workshop of the AAMAS conference.
 
-Before the PhD took most of my time, I spent five years building web and mobile products. Most recently I led a small frontend and mobile team, where I rewrote the company's mobile app in Flutter and built a B2B e-commerce platform in Next.js.
+Before the PhD I spent about five years building web and mobile products, most recently leading a small frontend and mobile team.
 
-These days most of my side projects are tools for coding agents. They include open-source kits for Claude Code, a Java framework for building agents, and a few Flutter and macOS apps. You can find them at [tansuasici.com](https://tansuasici.com) and below.
+I also build open-source tools and small apps on the side. They are listed below and on [tansuasici.com](https://tansuasici.com).
 
 I'm open to AI engineering and software engineering roles, remote or in İzmir. You can reach me on [LinkedIn](https://www.linkedin.com/in/tansuasici/).
 
@@ -17,7 +17,7 @@ I'm open to AI engineering and software engineering roles, remote or in İzmir. 
 | <img src="https://tansuasici.com/assets/logo/claudecodekit.png" width="28" height="28" alt="ClaudeCodeKit"> | [ClaudeCodeKit](https://claudecodekit.tansuasici.com/) | Make Claude behave like a staff engineer |
 | <img src="https://tansuasici.com/assets/logo/claudedesignkit.png" width="28" height="28" alt="ClaudeDesignKit"> | [ClaudeDesignKit](https://claudedesignkit.tansuasici.com/) | Make Claude an opinionated designer-engineer |
 | <img src="https://tansuasici.com/assets/logo/claudemarketingkit.png" width="28" height="28" alt="ClaudeMarketingKit"> | [ClaudeMarketingKit](https://claudemarketingkit.tansuasici.com/) | Make Claude an evidence-driven marketer |
-| <img src="https://claudeplaybookkit.tansuasici.com/assets/logo.png" width="28" height="28" alt="ClaudePlaybookKit"> | [ClaudePlaybookKit](https://claudeplaybookkit.tansuasici.com) | Opinionated engineering playbook for modern software teams |
+| <img src="https://tansuasici.com/assets/logo/claudeplaybookkit.png" width="28" height="28" alt="ClaudePlaybookKit"> | [ClaudePlaybookKit](https://claudeplaybookkit.tansuasici.com/) | Opinionated engineering playbook for modern software teams |
 | <img src="https://tansuasici.com/assets/logo/clauderesearchkit.png" width="28" height="28" alt="ClaudeResearchKit"> | [ClaudeResearchKit](https://clauderesearchkit.tansuasici.com/) | Make Claude a rigorous co-author |
 | <img src="https://tansuasici.com/assets/logo/claudevideokit.png" width="28" height="28" alt="ClaudeVideoKit"> | [ClaudeVideoKit](https://claudevideokit.tansuasici.com/) | Make Claude a careful video editor |
 | <img src="https://tansuasici.com/assets/logo/cleany.png" width="28" height="28" alt="Cleany"> | [Cleany](https://github.com/tansuasici/Cleany) | See where your disk space went, clean up safely |
@@ -32,21 +32,23 @@ I'm open to AI engineering and software engineering roles, remote or in İzmir. 
 | <img src="https://tansuasici.com/assets/logo/reshot.png" width="28" height="28" alt="Reshot"> | [Reshot](https://github.com/tansuasici/Reshot) | Screenshot, mark it up, share it |
 | <img src="https://tansuasici.com/assets/logo/soluvit.png" width="28" height="28" alt="Soluvit"> | [Soluvit](https://soluvit.tansuasici.com/) | Track UV exposure, estimate vitamin D in real time |
 | <img src="https://tansuasici.com/assets/logo/tansuasici.png" width="28" height="28" alt="tansuasici.com"> | [tansuasici.com](https://tansuasici.com/) | Personal portfolio |
+| <img src="https://tansuasici.com/assets/logo/tnsai.png" width="28" height="28" alt="TnsAI Framework"> | [TnsAI Framework](https://tnsai.dev/) | Java framework for building AI agents on the JVM |
 | <img src="https://tansuasici.com/assets/logo/vizity.png" width="28" height="28" alt="Vizity"> | [Vizity](https://vizity.xyz/) | Digital business cards, reinvented |
 <!-- PORTFOLIO:END -->
 
 ### Research
 | Project | Period |
 |---|---|
-| [Role Analysis, Design, and Implementation of Large Language Model (LLM)-Enhanced Multi-Agent Systems (MAS)](https://unisis.ege.edu.tr/avys/project/ECA4009F-02C7-480B-681E-08DE79D3FA35/b%C3%BCy%C3%BCk-dil-modelleri-llm-ile-g%C3%BC%C3%A7lendirilmis-%C3%A7ok-etmenli-sistemlerin-mas-rol-analizi-tasarimi-ve-ger%C3%A7eklestirimi) | February 24, 2026 — February 24, 2027 |
-| [AgentDSM-Eval: Developing a Framework on Evaluating Domain-specific Modeling Languages for Multi-agent Systems](https://unisis.ege.edu.tr/avys/project/3ACE0D11-9EF6-45C9-B7B1-9ECD2189CBE3/agentdsm-eval-%C3%A7ok-etmenli-sistem-alana-%C3%B6zg%C3%BC-modelleme-dilleri-i%C3%A7in-bir-degerlendirme-%C3%A7er%C3%A7evesinin-gelistirilmesi) | March 1, 2017 — March 1, 2020 |
-| [A Study on the Model-driven Development of Internet of Things Software based on Contiki Operating System](https://unisis.ege.edu.tr/avys/project/C0F5C32D-CD90-4FDA-A310-4BA9F9AF86EB/contiki-isletim-sistemi-tabanli-nesnelerin-interneti-yazilimlarinin-modellemeye-dayali-gelistirilmesi-i%C3%A7in-bir-durum-%C3%A7alismasi) | June 29, 2017 — March 17, 2020 |
+| [Role Analysis, Design, and Implementation of Large Language Model (LLM)-Enhanced Multi-Agent Systems (MAS)](https://unisis.ege.edu.tr/avys/project/ECA4009F-02C7-480B-681E-08DE79D3FA35/b%C3%BCy%C3%BCk-dil-modelleri-llm-ile-g%C3%BC%C3%A7lendirilmis-%C3%A7ok-etmenli-sistemlerin-mas-rol-analizi-tasarimi-ve-ger%C3%A7eklestirimi) | Feb 2026 – Feb 2027 |
+| [AgentDSM-Eval: Developing a Framework on Evaluating Domain-specific Modeling Languages for Multi-agent Systems](https://unisis.ege.edu.tr/avys/project/3ACE0D11-9EF6-45C9-B7B1-9ECD2189CBE3/agentdsm-eval-%C3%A7ok-etmenli-sistem-alana-%C3%B6zg%C3%BC-modelleme-dilleri-i%C3%A7in-bir-degerlendirme-%C3%A7er%C3%A7evesinin-gelistirilmesi) | Mar 2017 – Mar 2020 |
+| [A Study on the Model-driven Development of Internet of Things Software based on Contiki Operating System](https://unisis.ege.edu.tr/avys/project/C0F5C32D-CD90-4FDA-A310-4BA9F9AF86EB/contiki-isletim-sistemi-tabanli-nesnelerin-interneti-yazilimlarinin-modellemeye-dayali-gelistirilmesi-i%C3%A7in-bir-durum-%C3%A7alismasi) | Jun 2017 – Mar 2020 |
 
 ### Publications
 <!-- PUBLICATIONS:START -->
 | Title | Venue | Date |
 |---|---|---|
-| [Towards Engineering LLM-Enhanced Multi-Agent Systems: A Critical Examination of Roles](https://link.springer.com/chapter/10.1007/978-3-032-18011-7_12#citeas) | Engineering Multi-Agent Systems (EMAS 2025) | February 14, 2026 |
+| [A Hybrid Role-Based Reference Architecture for LLM-Enhanced Multi-Agent Systems](https://openreview.net/pdf?id=v6H3Zl2GLz) | 14th International Workshop on Engineering Multi-Agent Systems (EMAS 2026) | March 30, 2026 |
+| [Towards Engineering LLM-Enhanced Multi-Agent Systems: A Critical Examination of Roles](https://link.springer.com/chapter/10.1007/978-3-032-18011-7_12#citeas) | 13th International Workshop on Engineering Multi-Agent Systems (EMAS 2025) | February 14, 2026 |
 | [On the Use of the Analytic Hierarchy Process In the Evaluation of Domain-specific Modeling Languages for Multi-agent Systems](https://www.sciencedirect.com/science/article/abs/pii/S2590118420300800) | Journal of Computer Languages | February 1, 2021 |
 | [Applying Model Driven Engineering Techniques to the Development of Contiki-based IoT Systems](https://ieeexplore.ieee.org/abstract/document/8900788/) | SERP4IoT 2019 | May 27, 2019 |
 | [Model-driven Development of Contiki-based IoT Systems](https://www.researchgate.net/profile/Tansu-Asici/publication/336242456_Model-driven_Development_of_Contiki-based_IoT_Systems/links/5fcf2622a6fdcc697bebb6ee/Model-driven-Development-of-Contiki-based-IoT-Systems.pdf) | CEUR Workshop Proceedings | September 12, 2018 |
