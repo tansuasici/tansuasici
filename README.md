@@ -12,12 +12,13 @@ In my spare time, I build open-source tools and small apps, and I also do resear
 <!-- PORTFOLIO:START -->
 | | Project | Description |
 |:-:|---|---|
-| <img src="https://tansuasici.com/assets/logo/claudecodekit.png" width="28" height="28" alt="ClaudeCodeKit"> | [ClaudeCodeKit](https://claudecodekit.tansuasici.com/) | Make Claude behave like a staff engineer |
-| <img src="https://tansuasici.com/assets/logo/claudedesignkit.png" width="28" height="28" alt="ClaudeDesignKit"> | [ClaudeDesignKit](https://claudedesignkit.tansuasici.com/) | Make Claude an opinionated designer-engineer |
-| <img src="https://tansuasici.com/assets/logo/claudemarketingkit.png" width="28" height="28" alt="ClaudeMarketingKit"> | [ClaudeMarketingKit](https://claudemarketingkit.tansuasici.com/) | Make Claude an evidence-driven marketer |
-| <img src="https://tansuasici.com/assets/logo/claudeplaybookkit.png" width="28" height="28" alt="ClaudePlaybookKit"> | [ClaudePlaybookKit](https://claudeplaybookkit.tansuasici.com/) | Opinionated engineering playbook for modern software teams |
-| <img src="https://tansuasici.com/assets/logo/clauderesearchkit.png" width="28" height="28" alt="ClaudeResearchKit"> | [ClaudeResearchKit](https://clauderesearchkit.tansuasici.com/) | Make Claude a rigorous co-author |
-| <img src="https://tansuasici.com/assets/logo/claudevideokit.png" width="28" height="28" alt="ClaudeVideoKit"> | [ClaudeVideoKit](https://claudevideokit.tansuasici.com/) | Make Claude a careful video editor |
+| <img src="https://tansuasici.com/assets/logo/agenticboilerplate.png" width="28" height="28" alt="Agentic Boilerplate"> | [Agentic Boilerplate](https://github.com/tansuasici/AgenticBoilerplate) | One set of rules for every AI coding agent |
+| <img src="https://tansuasici.com/assets/logo/agenticcodekit.png" width="28" height="28" alt="Agentic Code Kit"> | [Agentic Code Kit](https://agenticcodekit.tansuasici.com/) | Make an AI coding agent plan first and verify before it's done |
+| <img src="https://tansuasici.com/assets/logo/agenticdesignkit.png" width="28" height="28" alt="Agentic Design Kit"> | [Agentic Design Kit](https://agenticdesignkit.tansuasici.com/) | A design discipline for AI coding agents |
+| <img src="https://tansuasici.com/assets/logo/agenticmarketingkit.png" width="28" height="28" alt="Agentic Marketing Kit"> | [Agentic Marketing Kit](https://agenticmarketingkit.tansuasici.com/) | Market your own product with sourced claims only |
+| <img src="https://tansuasici.com/assets/logo/agenticplaybookkit.png" width="28" height="28" alt="Agentic Playbook Kit"> | [Agentic Playbook Kit](https://agenticplaybookkit.tansuasici.com/) | Your team's rules, written as files an AI coding agent reads first |
+| <img src="https://tansuasici.com/assets/logo/agenticresearchkit.png" width="28" height="28" alt="Agentic Research Kit"> | [Agentic Research Kit](https://agenticresearchkit.tansuasici.com/) | Source-grounded academic writing in LaTeX and BibTeX |
+| <img src="https://tansuasici.com/assets/logo/agenticvideokit.png" width="28" height="28" alt="Agentic Video Kit"> | [Agentic Video Kit](https://agenticvideokit.tansuasici.com/) | Edit your own video, with the source footage untouched |
 | <img src="https://tansuasici.com/assets/logo/cleany.png" width="28" height="28" alt="Cleany"> | [Cleany](https://github.com/tansuasici/Cleany) | See where your disk space went, clean up safely |
 | <img src="https://tansuasici.com/assets/logo/countrystatecity.png" width="28" height="28" alt="CountryStateCity"> | [CountryStateCity](https://countrystatecity.tansuasici.com/) | Complete world location data, simple & reliable |
 | <img src="https://tansuasici.com/assets/logo/docsync.png" width="28" height="28" alt="DocSync"> | [DocSync](https://github.com/tansuasici/DocSync) | Write docs once in GitHub, publish everywhere |
